@@ -1,0 +1,11 @@
+.DS_Store
+
+# Assets no longer used by the site
+assets/favicon-512.png
+assets/work/pokebowl-make.jpg
+assets/work/pokebowl-card.jpg
+assets/work/tool-*.png
+assets/work/tool-*.jpg
+assets/work/woowathon.jpg
+assets/work/neatly-home.jpg
+assets/work/playimweb-3.jpg

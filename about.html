@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="ko" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About · always august</title>
+  <link rel="icon" href="assets/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
+  <link rel="apple-touch-icon" href="assets/favicon-180.png" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/wanteddev/wanted-sans@v1.0.3/packages/wanted-sans/fonts/webfonts/variable/split/WantedSansVariable.min.css" />
+  <link rel="stylesheet" href="styles.css?v=67" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Top bar -->
+  <button class="theme-toggle" type="button" aria-label="Toggle theme">
+    <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+  </button>
+
+  <header class="site-header">
+    <a class="site-header__logo" href="index.html" aria-label="Home">
+      <img class="logo logo--dark" src="assets/logo-dark.png" alt="" width="35" height="17" />
+      <img class="logo logo--light" src="assets/logo-light.png" alt="" width="35" height="17" />
+    </a>
+    <nav class="site-nav">
+      <a href="about.html" aria-current="page">About</a>
+      <a href="index.html#work">Work</a>
+      <a href="side.html">Side</a>
+      <a href="index.html#blog">Blog</a>
+    </nav>
+  </header>
+
+  <div class="lang-switch">
+    <button class="lang-switch__trigger" type="button" aria-haspopup="menu" aria-expanded="false"><span class="lang-switch__current">KR</span>
+      <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg>
+    </button>
+    <ul class="lang-switch__menu" role="menu" hidden>
+      <li><button type="button" role="menuitemradio" data-lang="ko">한국어 <span>KR</span></button></li>
+      <li><button type="button" role="menuitemradio" data-lang="en">English <span>EN</span></button></li>
+    </ul>
+  </div>
+
+
+  <main id="main" class="about-page">
+    <header class="page-hero reading-shell">
+      <h1 data-i18n="aboutTitle">저를 소개할게요</h1>
+      <p class="page-hero__copy" data-i18n="aboutIntro">반갑습니다, Developer Relations 오민석입니다.<br />개발자뿐만 아니라 조직 전체가 성장할 방법을 고민합니다.</p>
+      <figure class="page-hero__photo">
+        <img src="assets/work/profile.jpg" alt="오민석" width="1280" height="1600" />
+      </figure>
+    </header>
+
+    <section class="about-highlights reading-shell" aria-labelledby="highlights-title">
+      <h2 id="highlights-title" data-i18n="aboutMore">조금 더 알고 싶다면</h2>
+      <a class="about-highlight" href="#story-major">
+        <strong data-i18n="a1Title"></strong>
+        <span data-i18n="a1Short"></span>
+      </a>
+      <a class="about-highlight" href="#story-volunteer">
+        <strong data-i18n="a2Title"></strong>
+        <span data-i18n="a2Short"></span>
+      </a>
+      <a class="about-highlight" href="#story-education">
+        <strong data-i18n="a3Title"></strong>
+        <span data-i18n="a3Short"></span>
+      </a>
+      <a class="about-highlight" href="#story-devrel">
+        <strong data-i18n="a4Title"></strong>
+        <span data-i18n="a4Short"></span>
+      </a>
+      <a class="about-highlight" href="#story-now">
+        <strong data-i18n="a5Title"></strong>
+        <span data-i18n="a5Short"></span>
+      </a>
+    </section>
+
+    <article class="about-letter reading-shell">
+      <section id="story-major">
+        <p class="about-letter__lead" data-i18n="a1Lead"></p>
+        <p data-i18n="a1P1"></p>
+      </section>
+
+      <section id="story-volunteer">
+        <p class="about-letter__lead" data-i18n="a2Lead"></p>
+        <p data-i18n="a2P1"></p>
+        <figure class="story-figure">
+          <img class="story-figure__media is-natural" src="assets/work/ojisanta.jpg?v=2" alt="" loading="lazy" />
+          <figcaption data-i18n="a2Cap"></figcaption>
+        </figure>
+      </section>
+
+      <section id="story-education">
+        <p class="about-letter__lead" data-i18n="a3Lead"></p>
+        <p data-i18n="a3P1"></p>
+        <p data-i18n="a3P2"></p>
+        <figure class="story-figure">
+          <img class="story-figure__media" src="assets/work/lecture.jpg" alt="" loading="lazy" />
+          <figcaption data-i18n="a3Cap"></figcaption>
+        </figure>
+      </section>
+
+      <section id="story-devrel">
+        <p class="about-letter__lead" data-i18n="a4Lead"></p>
+        <p data-i18n="a4P1"></p>
+        <figure class="story-figure">
+          <img class="story-figure__media" src="assets/work/heattech.jpg" alt="" loading="lazy" />
+          <figcaption data-i18n="a4Cap"></figcaption>
+        </figure>
+      </section>
+
+      <section id="story-now">
+        <p class="about-letter__lead" data-i18n="a5Lead"></p>
+        <p data-i18n="a5P1"></p>
+        <p data-i18n="a5P2"></p>
+        <figure class="story-figure">
+          <img class="story-figure__media" src="assets/work/playimweb-2.jpg" alt="" loading="lazy" />
+          <figcaption data-i18n="a5Cap"></figcaption>
+        </figure>
+        <p data-i18n="aOutro"></p>
+      </section>
+    </article>
+
+    <nav class="about-social reading-shell" aria-label="Social links">
+      <a href="https://www.linkedin.com/in/minsukiya" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M20.4 2H3.6A1.6 1.6 0 0 0 2 3.6v16.8A1.6 1.6 0 0 0 3.6 22h16.8a1.6 1.6 0 0 0 1.6-1.6V3.6A1.6 1.6 0 0 0 20.4 2zM8 19H5V9.5h3V19zM6.5 8.2a1.7 1.7 0 1 1 0-3.5 1.7 1.7 0 0 1 0 3.5zM19 19h-3v-4.6c0-1.1 0-2.5-1.5-2.5s-1.8 1.2-1.8 2.4V19h-3V9.5h2.9v1.3c.4-.8 1.4-1.5 2.9-1.5 3.1 0 3.6 2 3.6 4.7V19z"/></svg></a>
+      <a href="#" aria-label="GitHub"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.4-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.4 1.1 2.9.8.1-.7.4-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5a3.9 3.9 0 0 1 1-2.7 3.6 3.6 0 0 1 .1-2.7s.8-.3 2.8 1a9.6 9.6 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7a3.9 3.9 0 0 1 1 2.7c0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg></a>
+      <a href="mailto:minsukiya@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
+    </nav>
+  </main>
+
+  <footer class="site-footer shell">
+    <p>© 2026 Minseok OH. All rights reserved.</p>
+    <a class="site-footer__social" href="https://www.linkedin.com/in/minsukiya" target="_blank" rel="noopener" aria-label="LinkedIn">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M20.4 2H3.6A1.6 1.6 0 0 0 2 3.6v16.8A1.6 1.6 0 0 0 3.6 22h16.8a1.6 1.6 0 0 0 1.6-1.6V3.6A1.6 1.6 0 0 0 20.4 2zM8 19H5V9.5h3V19zM6.5 8.2a1.7 1.7 0 1 1 0-3.5 1.7 1.7 0 0 1 0 3.5zM19 19h-3v-4.6c0-1.1 0-2.5-1.5-2.5s-1.8 1.2-1.8 2.4V19h-3V9.5h2.9v1.3c.4-.8 1.4-1.5 2.9-1.5 3.1 0 3.6 2 3.6 4.7V19z"/></svg>
+    </a>
+  </footer>
+
+  <script src="script.js?v=61"></script>
+</body>
+</html>
