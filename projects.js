@@ -190,7 +190,7 @@ window.PROJECTS = [
     id: 'branding',
     company: { ko: '우아한형제들 · 아임웹 · 기술 브랜딩', en: 'Woowa Bros. · imweb · Tech branding' },
     title: { ko: '이름이 알려진 무대에서, 이름을 알리는 무대로', en: 'From a Stage Everyone Knew to One That Makes Us Known' },
-    summary: { ko: '현장 1,500명이 찾은 우아콘 2025를 운영한 뒤, 외부에 잘 알려지지 않은 아임웹에서는 오프라인 기술 밋업 테크그라운드를 만들었어요. 640명이 신청했어요.', en: 'After running WOOWACON 2025 with 1,500 people on site, I built TechGround, an offline tech meetup, at imweb, a company few outside knew. 640 people applied.' },
+    summary: { ko: '현장 1,500명이 찾은 우아콘 2025를 운영한 뒤, 외부에 잘 알려지지 않은 아임웹에서는 오프라인 기술 밋업 테크그라운드를 만들었어요. 정원의 9배가 넘는 신청이 모였어요.', en: 'After running WOOWACON 2025 with 1,500 people on site, I built TechGround, an offline tech meetup, at imweb, a company few outside knew. Applications topped nine times the seats.' },
     cover: W + 'woowacon.jpg',
     story: [
       {
@@ -220,8 +220,8 @@ window.PROJECTS = [
         ],
       },
       {
-        h: { ko: '결과: 640명 신청과 남은 과제', en: 'Result: 640 applications and what’s left to fix' },
-        p: { ko: '모집을 연 지 2주 만에 640명이 신청했어요. 절반 이상이 4년 차 이상이었고, 네이버, 카카오, 쿠팡, 우아한형제들, 토스 등 여러 회사의 엔지니어들이 관심을 보였어요. 아임웹을 웹사이트 빌더로만 알던 엔지니어들이 아임웹의 기술 이야기를 들으러 직접 찾아왔어요.<br><br>아쉬운 점도 분명했어요. 저녁에 열다 보니 세션만으로 시간이 빠듯했고, 오피스라는 공간 때문에 인원과 동선, 스크린 가시성을 충분히 챙기기 어려웠어요. 다음 테크그라운드는 외부 장소에서 더 크게 열고, 엔지니어뿐 아니라 다양한 직군의 이야기도 담으려고 해요.', en: 'Within two weeks of opening, 640 people applied. More than half had 4+ years of experience, and engineers from Naver, Kakao, Coupang, Woowa Bros., Toss and more showed interest. People who knew imweb only as a website builder came in person to hear about its engineering.<br><br>There were clear lessons too. Holding it in the evening left only enough time for sessions, and the office space limited headcount, movement and screen visibility. The next TechGround is planned at an outside venue, bigger, and with stories from other roles beyond engineering.' },
+        h: { ko: '결과: 정원의 9배가 모인 신청과 남은 과제', en: 'Result: 9x oversubscribed, and what’s left to fix' },
+        p: { ko: '모집을 연 지 2주 만에 정원의 9배가 넘는 신청이 모였어요. 타깃인 4년 차 이상 엔지니어가 절반 이상이었고, 주요 빅테크와 스타트업에 재직하는 엔지니어들이 많은 관심을 보였어요. 아임웹을 웹사이트 빌더로만 알던 엔지니어들이 아임웹의 기술 이야기를 들으러 직접 찾아왔어요.<br><br>아쉬운 점도 분명했어요. 저녁에 열다 보니 세션만으로 시간이 빠듯했고, 오피스라는 공간 때문에 인원과 동선, 스크린 가시성을 충분히 챙기기 어려웠어요. 다음 테크그라운드는 외부 장소에서 더 크게 열고, 엔지니어뿐 아니라 다양한 직군의 이야기도 담으려고 해요.', en: 'Within two weeks of opening, applications topped nine times the seats. More than half were our target, engineers with 4+ years of experience, and many came from major big tech companies and startups. People who knew imweb only as a website builder came in person to hear about its engineering.<br><br>There were clear lessons too. Holding it in the evening left only enough time for sessions, and the office space limited headcount, movement and screen visibility. The next TechGround is planned at an outside venue, bigger, and with stories from other roles beyond engineering.' },
         fig: { src: W + 'techground-session.jpg', alt: { ko: '테크그라운드 세션 현장', en: 'A TechGround session' } },
       },
     ],
