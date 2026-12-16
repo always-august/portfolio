@@ -222,7 +222,8 @@ window.PROJECTS = [
       {
         h: { ko: '공통 디자인 에셋과 서포터 가이드', en: 'Shared design assets and a supporter guide' },
         p: { ko: '흩어져 있어도 같은 행사에 참여하고 있다는 감각이 중요했어요. 그래서 공통 디자인 에셋을 만들어 컬러 코드와 규격, 소재까지 적어 나눴고, 각 지역 서포터에게 예산을 따로 배정해 기본 연출은 통일하되 오피스마다의 분위기는 살릴 수 있게 했어요. 티셔츠와 스티커 같은 굿즈도 같은 디자인으로 각 지역에서 만들었는데, 참가자가 적어 현지 제작이 어려웠던 아르헨티나 팀에는 한국에서 직접 굿즈를 보내기도 했어요.<br><br>시간대가 크게 달라서 정기 회의 대신 엔티티별 미팅을 잡았고, 개별 연락 대신 서포터용 가이드 문서와 체크리스트로 소통했어요. 슬랙에 공지를 하나 올릴 때마다 긴장했던 기억이 남아 있어요.', en: 'Even spread out, people needed to feel they were in the same event. So we made shared design assets with color codes, sizes and materials spelled out, and gave each regional supporter their own budget so the basics stayed unified while each office kept its own feel. Goods like T-shirts and stickers used the same design and were made locally; for the Argentina team, too small for local production, we shipped goods from Korea.<br><br>With time zones so far apart, we held entity-by-entity meetings instead of regular all-hands, and communicated through a supporter guide and checklist instead of one-off messages. I still remember the tension every time we posted an announcement in Slack.' },
-        pair: [{ src: W + 'global-pizza.jpg', alt: { ko: '공통 키비주얼로 꾸민 베를린 현장', en: 'The Berlin venue dressed in the shared key visual' } }, { src: W + 'global-photobooth.jpg', alt: { ko: '같은 디자인으로 만든 굿즈 티셔츠', en: 'Goods T-shirts made from the same design' } }],
+        pair: [{ src: W + 'global-pizza-sq.jpg', alt: { ko: '공통 키비주얼로 꾸민 베를린 현장', en: 'The Berlin venue dressed in the shared key visual' } }, { src: W + 'global-photobooth-sq.jpg', alt: { ko: '현지 담당자들과 공간 셋팅', en: 'Setting up the space with the local team' } }],
+        pairNatural: true,
       },
       {
         h: { ko: '노동법 제약을 보완한 온라인 운영', en: 'Online operations that made up for labor-law limits' },
