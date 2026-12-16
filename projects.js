@@ -213,6 +213,7 @@ window.PROJECTS = [
       {
         h: { ko: '여섯 나라가 함께한 첫 글로벌 행사', en: 'My first event with six countries' },
         p: { ko: '우아한형제들은 전 세계 70여 개국에서 서비스를 운영하는 딜리버리히어로의 한 엔티티예요. 나라와 시장은 달라도 더 나은 고객 경험이라는 같은 목표를 향해 각자 기술로 도전하고 있어요. 그 도전들을 한데 잇기 위해 열린 자리가 글로벌 해커톤 2025였어요.<br><br>우리 DevRel 팀은 이 해커톤에 오거나이저로 참여했어요. 한국에서 기술 커뮤니티를 운영하며 쌓은 경험으로 여러 지역의 팀을 연결하고, 서로 다른 환경을 조율하는 역할이었어요. 국내 행사는 여러 번 만들어봤지만, 독일, 아랍에미리트, 스페인, 싱가포르, 아르헨티나, 한국이 한꺼번에 움직이는 행사는 처음이었어요.', en: 'Woowa Bros. is one of Delivery Hero’s entities, which together operate in about 70 countries. Markets differ, but everyone pushes with technology toward the same goal of a better customer experience. Global Hackathon 2025 was held to tie those efforts together.<br><br>Our DevRel team joined as organizers, using our experience running tech communities in Korea to connect teams across regions and coordinate their different environments. I had built many events at home, but this was my first with Germany, the UAE, Spain, Singapore, Argentina and Korea all moving at once.' },
+        fig: { src: W + 'global-hackathon.jpg', alt: { ko: '글로벌 해커톤 현장', en: 'At the global hackathon' } },
       },
       {
         h: { ko: '오피스를 베이스캠프로 잇는 온·오프라인 방식', en: 'Offices as base camps, linked online and offline' },
@@ -232,8 +233,7 @@ window.PROJECTS = [
       {
         h: { ko: '라이브 킥오프와 점수 표준화로 뽑은 상위 10팀', en: 'A live kickoff, and a top 10 picked by standardized scores' },
         p: { ko: '드디어 막이 오르는 날, 온라인으로만 만나던 오거나이저들이 베를린 딜리버리히어로 오피스에 모였어요. 킥오프에서는 모두가 같은 시각에 시작한다는 걸 보여주려고 각 지역을 라이브로 연결해 인사를 나눴어요. "여기는 두바이, 현지 시각 오후 3시예요", "서울의 우아한형제들입니다, 여기는 오후 8시예요". 화면 너머로 서로를 보며 설렘이 커지는 게 느껴졌어요.<br><br>평가에서는 지역과 조직이 달라도 같은 기준으로 공정하게 보는 구조가 핵심이었어요. 각 엔티티가 자체 예선 데모데이를 열면 점수를 중앙에서 다시 정제했어요. 조직마다 채점 방식과 편차가 달라서, 각 팀이 소속 조직 평균에 비해 얼마나 뛰어난지를 기준으로 표준화해 상위 10팀을 골랐어요. 상위 10팀이 정해지자마자 AI로 소개 영상을 만들어 발표했고, 팀 이름이 하나씩 불릴 때마다 각 지역에서 환호가 터졌어요. 최종 수상 4팀 가운데에는 우아한형제들 팀도 있었어요.', en: 'On launch day, organizers who had only met online gathered at Delivery Hero’s Berlin office. To show everyone was starting at the same moment, the kickoff linked each region live for greetings: “This is Dubai, 3 p.m. local time,” “Woowa Bros. in Seoul, it’s 8 p.m. here.” You could feel the excitement grow as people saw each other through the screen.<br><br>For judging, the key was a fair structure that applied the same standard across regions and orgs. Each entity held its own preliminary demo day, and the scores were refined centrally. Since scoring styles and spreads differed by org, we standardized by how far each team stood above its own org’s average and picked the top 10. As soon as the top 10 were set, we announced them with an AI-made video, and every region cheered as its team names came up. A Woowa Bros. team was among the four final winners.' },
-        fig: { src: W + 'global-hackathon.jpg', alt: { ko: '글로벌 해커톤 현장', en: 'At the global hackathon' } },
-        fig2: { src: W + 'global-selfie.jpg', alt: { ko: '베를린 오피스에서 만난 동료와 함께', en: 'With a colleague at the Berlin office' } },
+        fig: { src: W + 'global-selfie.jpg', alt: { ko: '베를린 오피스에서 만난 동료와 함께', en: 'With a colleague at the Berlin office' } },
       },
       {
         h: { ko: '회고: 글로벌 행사의 커뮤니케이션 비용', en: 'Looking back: the communication cost of a global event' },
