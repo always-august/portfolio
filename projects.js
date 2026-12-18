@@ -206,7 +206,7 @@ window.PROJECTS = [
   {
     id: 'global',
     company: { ko: '우아한형제들 · 딜리버리히어로 글로벌 해커톤 2025', en: 'Woowa Bros. · Delivery Hero Global Hackathon 2025' },
-    title: { ko: '여섯 나라가 같은 시각에 시작한 해커톤', en: 'A Hackathon That Started at the Same Moment in Six Countries' },
+    title: { ko: '7개의 시간대에서 동시에 해커톤하기', en: 'Running One Hackathon Across Seven Time Zones at Once' },
     summary: { ko: '딜리버리히어로 글로벌 해커톤의 오거나이저로, 서로 다른 나라와 시간대의 기술 조직이 같은 시각에 함께 몰입할 수 있도록 행사를 설계하고 운영했어요.', en: 'As an organizer of the Delivery Hero Global Hackathon, I helped design and run an event where engineering orgs across countries and time zones could dive in together at the same moment.' },
     cover: W + 'global-hackathon.jpg',
     story: [
